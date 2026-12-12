@@ -26,5 +26,15 @@
     "traces": {
       "enabled": true
     }
-  }
+  },
+  "routes": [
+    {
+      "pattern": "godigitally.ca",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.godigitally.ca",
+      "custom_domain": true
+    }
+  ]
 }
