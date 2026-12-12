@@ -15,6 +15,9 @@ const cspHeader = `
 const nextConfig = {
   poweredByHeader: false,
   trailingSlash: true,
+  turbopack: {
+    root: import.meta.dirname,
+  },
   images: {
     unoptimized: true,
   },
