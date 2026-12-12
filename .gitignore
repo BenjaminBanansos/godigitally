@@ -1,0 +1,19 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# open-next / cloudflare
+/.open-next/
+/.wrangler/
+
+# misc
+.DS_Store
+*.pem
+.env*
+next-env.d.ts
+tsconfig.tsbuildinfo
